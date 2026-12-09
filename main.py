@@ -2,9 +2,8 @@
 import os
 
 LINE = (
-    "Ompel: a chonky tuxedo cat in full formal wear who skips every gala "
-    "to drill his whole head into your armpit and fall asleep there, "
-    "like it's the only warm burrow left on Earth."
+    "Ompel: chonky tuxedo, dressed for a gala, spends every night wedged "
+    "headfirst in my armpit like it's his reserved seat."
 )
 
 
